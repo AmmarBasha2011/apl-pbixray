@@ -1,0 +1,20 @@
+{
+  "name": "pbixray",
+  "package": "pbixray",
+  "version": "1.0.0",
+  "title": "مكتبة pbixray — مكتبة pbixray للغة APL للغة APL",
+  "description": "مكتبة pbixray للغة APL. كلمات عربية للغة APL تلف حزمة pbixray.",
+  "entry": "pbixray_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pbixray"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pbixray"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pbixray"
+}
