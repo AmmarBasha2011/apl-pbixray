@@ -3,7 +3,7 @@
  "package": "pbixray",
  "version": "1.0.0",
  "title": "مكتبة pbixray للغة APL",
- "description": "مكتبة pbixray للغة APL. كلمات عربية للغة APL تلف حزمة pbixray.",
+ "description": "تحليل ملفات Power BI واستخراج نموذج بياناتها بأسماء عربية: النسخ الاحتياطية والجداول.",
  "entry": "pbixray_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
